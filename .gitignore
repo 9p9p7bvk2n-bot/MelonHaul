@@ -1,0 +1,9 @@
+.godot/
+build/
+*.keystore
+*.jks
+export_credentials.cfg
+shorts/work/
+shorts/*.mp4
+shorts/*.png
+android/
